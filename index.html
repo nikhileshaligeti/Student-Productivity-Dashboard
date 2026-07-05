@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Productivity Dashboard</h1>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#greeting">Home</a></li>
+            <li><a href="#todo">Todo</a></li>
+            <li><a href="#attendance">Attendance</a></li>
+            <li><a href="#timer">Study Timer</a></li>
+            <li><a href="#notes">Notes</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- Greeting -->
+        <section id="greeting">
+            <h2>Welcome 👋</h2>
+            <p id="date"></p>
+        </section>
+
+        <!-- Progress -->
+        <section id="progress">
+
+            <div class="card">
+                <h3>Completed Tasks</h3>
+                <p>0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending Tasks</h3>
+                <p>0</p>
+            </div>
+
+            <div class="card">
+                <h3>Attendance</h3>
+                <p>0%</p>
+            </div>
+
+            <div class="card">
+                <h3>Study Time</h3>
+                <p>00:00:00</p>
+            </div>
+
+        </section>
+
+        <!-- Todo -->
+        <section id="todo">
+
+            <h2>Todo List</h2>
+
+            <input
+                type="text"
+                placeholder="Enter a task">
+
+            <button>Add Task</button>
+
+            <ul>
+
+            </ul>
+
+        </section>
+
+        <!-- Attendance -->
+        <section id="attendance">
+
+            <h2>Attendance Calculator</h2>
+
+            <input
+                type="number"
+                placeholder="Classes Attended">
+
+            <input
+                type="number"
+                placeholder="Total Classes">
+
+            <button>Calculate</button>
+
+            <p>Attendance: 0%</p>
+
+        </section>
+
+        <!-- Timer -->
+        <section id="timer">
+
+            <h2>Study Timer</h2>
+
+            <h3>00:00:00</h3>
+
+            <button>Start</button>
+
+            <button>Pause</button>
+
+            <button>Reset</button>
+
+        </section>
+
+        <!-- Notes -->
+        <section id="notes">
+
+            <h2>Notes</h2>
+
+            <textarea
+                rows="8"
+                placeholder="Write your notes..."></textarea>
+
+            <br>
+
+            <button>Save Note</button>
+
+        </section>
+
+        <!-- About -->
+        <section id="about">
+
+            <h2>About</h2>
+
+            <p>
+                This Student Productivity Dashboard is built using
+                HTML, CSS and JavaScript.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            &copy; 2026 Student Productivity Dashboard
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
